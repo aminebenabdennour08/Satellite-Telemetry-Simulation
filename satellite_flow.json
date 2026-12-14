@@ -1,0 +1,19 @@
+[
+    {
+        "id": "a3605713416cd998",
+        "type": "file",
+        "z": "8b94f3ba814a9cd4",
+        "name": "Enregistrer CSV",
+        "filename": "C:\\Users\\user\\Desktop\\ProjetIoT\\Telemetry.csv",
+        "filenameType": "str",
+        "appendNewline": true,
+        "createDir": true,
+        "overwriteFile": "false",
+        "encoding": "none",
+        "x": 640,
+        "y": 780,
+        "wires": [
+            []
+        ]
+    }
+]
